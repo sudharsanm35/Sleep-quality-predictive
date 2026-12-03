@@ -1,0 +1,42 @@
+{
+  "best_model_name": "Logistic Regression",
+  "best_accuracy": 80.17,
+  "all_results": {
+    "Logistic Regression": 80.17,
+    "Random Forest": 74.0,
+    "Decision Tree": 62.83,
+    "SVM": 77.67
+  },
+  "feature_cols": [
+    "sleep_duration_hours",
+    "bedtime_hour",
+    "wakeup_hour",
+    "caffeine_intake",
+    "exercise_duration_min",
+    "screen_time_min",
+    "stress_level",
+    "mood_before_sleep",
+    "sleep_interruptions"
+  ],
+  "caffeine_map": {
+    "None": 0,
+    "Low": 1,
+    "Moderate": 2,
+    "High": 3
+  },
+  "mood_map": {
+    "Happy": 0,
+    "Neutral": 1,
+    "Sad": 2,
+    "Anxious": 3
+  },
+  "interruption_map": {
+    "No": 0,
+    "Yes": 1
+  },
+  "classes": [
+    "Average",
+    "Good",
+    "Poor"
+  ]
+}
